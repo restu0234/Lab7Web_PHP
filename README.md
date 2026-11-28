@@ -35,4 +35,38 @@
 ![Gambar27](media/tampilan_form_get.png)
 ![Gambar28](media/tampilan_form_get_.png)
 
+### Berikut jawaban ringkas dan jelas untuk pertanyaan evaluasi pemrograman web berbasis PHP: ###
+
+### 1. Apa perbedaan pemrosesan client-side dan server-side?
+
+* **Client-side** dieksekusi langsung di peramban (*browser*) pengguna (misalnya dengan JavaScript). Cocok untuk interaksi antarmuka instan, animasi, atau validasi awal di layar tanpa memuat ulang halaman, tetapi kodenya bisa dilihat dan dimodifikasi oleh pengguna.
+* **Server-side** dieksekusi di server web (misalnya dengan PHP) sebelum HTML dikirim ke *browser*. Cocok untuk memproses data form, mengakses database, autentikasi, dan menyembunyikan logika/kredensial penting dari pengguna.
+
+### 2. Mengapa file PHP harus dijalankan melalui web server?
+
+PHP adalah bahasa *server-side*, sehingga kode di dalam blok `<?php ... ?>` tidak dipahami langsung oleh *browser*. Web server (seperti Apache/Nginx) akan mencegat permintaan file `.php`, meneruskannya ke mesin PHP untuk dieksekusi, lalu mengirimkan hasil akhirnya (umumnya berupa HTML) ke *browser*. Jika dibuka langsung lewat *file path* (`file:///...`), kode PHP tidak akan dijalankan dan dapat tampil apa adanya atau tidak diproses.
+
+### 3. Apa fungsi tanda `$` pada variabel PHP?
+
+Tanda `$` berfungsi sebagai penanda (*prefix*) bahwa sebuah nama merupakan **variabel** di PHP (misalnya `$nama`, `$mahasiswa`, `$data`). Dengan tanda ini, PHP membedakan nama variabel dari nama fungsi, konstanta, kata kunci bahasa, atau teks biasa.
+
+### 4. Apa perbedaan metode GET dan POST?
+
+* **GET**: Mengirimkan data melalui *query string* di URL (contoh: `halaman.php?nama=Alya&prodi=TI`). Cocok untuk pencarian, filter, atau navigasi halaman; panjang data terbatas dan parameter tampak di URL (tidak disarankan untuk data sensitif).
+* **POST**: Mengirimkan data di dalam *body* permintaan HTTP, tidak menempel di URL. Cocok untuk pengiriman form, data sensitif, atau operasi yang mengubah data (seperti input formulir mahasiswa atau penyimpanan data).
+
+### 5. Mengapa input pengguna perlu divalidasi di sisi server?
+
+Validasi *client-side* bisa dilewati (misalnya dengan mematikan JavaScript, mengedit HTML lewat *DevTools*, atau mengirim *request* langsung ke *endpoint* PHP). Validasi *server-side* memastikan data yang benar-benar diproses memenuhi aturan (wajib diisi, tipe/rentang angka sesuai, format email valid) demi **keamanan** dan **integritas data**.
+
+### 6. Apa fungsi `htmlspecialchars()` ketika menampilkan data dari form?
+
+Fungsi `htmlspecialchars()` mengubah karakter khusus HTML (seperti `<`, `>`, `&`, `"`, `'`) menjadi entitas HTML aman (seperti `&lt;`, `&gt;`, `&amp;`, `&quot;`). Tujuannya mencegah serangan **XSS (*Cross-Site Scripting*)** dan menjaga tata letak halaman tidak rusak jika pengguna mengetikkan karakter atau tag HTML pada input form.
+
+### 7. Apa manfaat penggunaan `function` dalam program PHP?
+
+* **Reusability (dapat dipakai berulang)**: Logika yang sama (seperti menghitung diskon, luas, atau format Rupiah) cukup ditulis sekali dan dipanggil berkali-kali.
+* **Modularitas dan keterbacaan**: Kode terpecah menjadi bagian-bagian kecil dengan tugas jelas sehingga lebih mudah dibaca dan dipahami.
+* **Kemudahan perawatan (*maintenance*)**: Jika ada aturan atau rumus yang berubah, cukup diperbarui di satu tempat (di dalam *function*) tanpa mencari ke seluruh baris kode.
+
 
