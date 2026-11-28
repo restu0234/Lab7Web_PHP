@@ -34,7 +34,12 @@
 ![Gambar26](media/code_ifendforeach.png)
 ![Gambar27](media/tampilan_form_get.png)
 ![Gambar28](media/tampilan_form_get_.png)
-
+![Gambar29](media/code_function_rupiah.png)
+![Gambar30](media/Tampilan_harga_rupiah.png)
+![Gambar31](media/input_NIM_over.png)
+![Gambar32](media/input_kosong_semua.png)
+![Gambar33](media/tampilan_succes.png)
+![Gambar34](media/tampilan_succes_after_reset.png)
 ### Berikut jawaban ringkas dan jelas untuk pertanyaan evaluasi pemrograman web berbasis PHP: ###
 
 ### 1. Apa perbedaan pemrosesan client-side dan server-side?
